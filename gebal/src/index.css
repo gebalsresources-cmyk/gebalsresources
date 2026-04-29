@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Poppins', system-ui, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  
+  --color-navy-900: #02044F;
+  --color-navy-800: #030562;
+  --color-navy-700: #040775;
+  
+  --color-royal-600: #0902A7;
+  --color-royal-500: #0A03BA;
+  --color-royal-400: #0B04CD;
+  
+  --color-gold-400: #FFD54F;
+  --color-gold-500: #FFC313;
+  --color-gold-600: #E6A800;
+  
+  --color-neutral-50: #FFFFFF;
+  --color-neutral-100: #F5F5F5;
+  --color-neutral-200: #EEEEEE;
+  --color-neutral-300: #E0E0E0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-neutral-50);
+  color: var(--color-navy-900);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-navy-900);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold-500);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-400);
+}
+
+/* Selection color */
+::selection {
+  background-color: var(--color-gold-500);
+  color: var(--color-navy-900);
+}
+
+/* Gold glow effect */
+.gold-glow {
+  box-shadow: 0 0 20px rgba(255, 195, 19, 0.4),
+              0 0 40px rgba(255, 195, 19, 0.2);
+}
+
+.gold-glow-hover:hover {
+  box-shadow: 0 0 25px rgba(255, 195, 19, 0.5),
+              0 0 50px rgba(255, 195, 19, 0.3);
+}
+
+/* Blue glow effect */
+.blue-glow {
+  box-shadow: 0 0 30px rgba(9, 2, 167, 0.3);
+}

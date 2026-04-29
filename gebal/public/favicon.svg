@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD54F"/>
+      <stop offset="50%" style="stop-color:#FFC313"/>
+      <stop offset="100%" style="stop-color:#E6A800"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0902A7"/>
+      <stop offset="100%" style="stop-color:#02044F"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Water splash droplets -->
+  <ellipse cx="12" cy="18" rx="5" ry="8" fill="url(#goldGrad)" opacity="0.6"/>
+  <ellipse cx="6" cy="35" rx="3" ry="5" fill="url(#goldGrad)" opacity="0.5"/>
+  <ellipse cx="18" cy="12" rx="3" ry="6" fill="url(#goldGrad)" opacity="0.4"/>
+  
+  <!-- Main Circle -->
+  <circle cx="50" cy="50" r="42" fill="url(#blueGrad)"/>
+  <circle cx="50" cy="50" r="39" fill="none" stroke="url(#goldGrad)" stroke-width="3"/>
+  
+  <!-- GR Text -->
+  <text x="50" y="62" font-family="Georgia, serif" font-size="36" font-weight="700" fill="url(#goldGrad)" text-anchor="middle">GR</text>
+  
+  <!-- Water splash accent -->
+  <path d="M70 30 Q74 38 70 46 Q66 38 70 30" fill="url(#goldGrad)" opacity="0.8"/>
+</svg>
